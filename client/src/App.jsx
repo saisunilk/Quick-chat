@@ -6,12 +6,13 @@ import ProfilePage from './Pages/ProfilePage.jsx'
 import {Toaster} from "react-hot-toast";
 import { useContext } from 'react'
 import { AuthContext } from '../context/AuthContext.jsx'
+import assets from './assets/assets.js'
 
 const App = () => {
   const {authUser} = useContext(AuthContext)
   return (
-    <div className='bg-[url("./src/assets/bgImage.svg")] 
-    bg-contain'>
+    <div style={{ backgroundImage: `url(${assets.bgImage})` }}
+         className='bg-contain'>
     <Toaster></Toaster>
       <Routes>
         <Route path='/' element={authUser ? <HomePage/> : <Navigate to='/login'/>}/>
