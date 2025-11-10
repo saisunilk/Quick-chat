@@ -1,0 +1,33 @@
+# Node
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+.next/
+.vite/
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
+
+# Temporary files
+tmp/
+uploads/
+
+# Editor and IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Misc
+.cache/
+.eslintcache
