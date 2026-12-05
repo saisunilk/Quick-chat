@@ -12,9 +12,11 @@ const app = express();
 const server = http.createServer(app);
 
 //initialize the socket.io
-export const io= new Server(server, {
-    cors: {origin : "*"}
-})
+export const io = new Server(server, {
+    cors: {
+        origin: "https://quick-chat-beta-six.vercel.app"
+    }
+});
 
 
 //store online users
