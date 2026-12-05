@@ -23,3 +23,5 @@ This repository contains two main folders:
 - A MongoDB database URI
 - (Optional) Cloudinary account if you want image uploads
 
+
+live demo : https://quick-chat-beta-six.vercel.app/login
